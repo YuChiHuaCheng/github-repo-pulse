@@ -39,7 +39,7 @@
 
 ## 下载与安装
 
-前往 [GitHub Releases](https://github.com/YuChiHuaCheng/github-repo-pulse/releases) 下载 `GitHubRepoPulse-v1.0.0-macOS-arm64.zip`，解压得到 **`GitHub仓库浮窗.app`**，建议拖入「应用程序（`/Applications`）」后双击运行。
+前往 [GitHub Releases](https://github.com/YuChiHuaCheng/github-repo-pulse/releases) 下载 `GitHubRepoPulse-v1.0.0-macOS-arm64.dmg`，双击挂载镜像后将 **`GitHub仓库浮窗.app`** 拖入右侧 **`Applications`**（应用程序）文件夹即可。
 
 > **签名提示**：本应用采用本地临时签名（Ad-hoc），未经 Apple 开发者公证。首次打开若提示无法验证开发者，请在「系统设置 → 隐私与安全性」中点击「仍要打开」，或执行：
 > ```bash
@@ -68,6 +68,9 @@
 ```bash
 # 一键生成图标、编译主程序与 WidgetKit 扩展、Ad-hoc 签名并注册到系统小组件库
 zsh build.sh
+
+# 打包为 macOS DMG 镜像安装包（含 Applications 拖拽快捷方式）
+zsh package_dmg.sh
 
 # 运行全量离线单元测试
 zsh test.sh
@@ -98,6 +101,7 @@ github-repo-pulse/
 │       └── GitHubWidgetExtension.swift        # WidgetKit 原生桌面小组件（小/中/大号）
 ├── Tests/                                     # 3 套 Swift 自动化回归测试套件
 ├── build.sh                                   # 一键编译、打包、签名与 PlugInKit 注册脚本
+├── package_dmg.sh                             # 一键生成 macOS DMG 镜像安装包
 ├── test.sh                                    # 离线单测与 --live 实网联调入口
 └── LICENSE                                    # MIT 开源协议
 ```
