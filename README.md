@@ -21,10 +21,21 @@
 
 ## 效果预览
 
+### 1. macOS 原生桌面小组件（小 / 中 / 大号）
+
 <p align="center">
-  <img src="assets/preview-hud.png" alt="GitHubRepoPulse 桌面浮窗实拍" width="360" />
+  <img src="assets/preview-widgets.png" alt="GitHubRepoPulse 原生 macOS 桌面小组件（小号总览 / 中号仓库看板 / 大号仓库与待处理 Issue）" width="820" />
+</p>
+<p align="center">
+  <sub>小号「GitHub 数据总览」 · 中号「GitHub 仓库看板」 · 大号「仓库看板与待处理 Issue」（主程序关闭亦可后台独立刷新）</sub>
+</p>
+
+### 2. 桌面可置顶浮窗 & 账号偏好设置
+
+<p align="center">
+  <img src="assets/preview-hud.png" alt="GitHubRepoPulse 桌面浮窗实拍" width="350" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/preview-settings.png" alt="GitHubRepoPulse 账号与偏好设置" width="430" />
+  <img src="assets/preview-settings.png" alt="GitHubRepoPulse 账号与偏好设置" width="420" />
 </p>
 <p align="center">
   <sub>左：GitHub Primer Dark 风格桌面浮窗 · 右：双模式账号与展示偏好设置</sub>
